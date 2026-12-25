@@ -1,0 +1,1762 @@
+951   15:16:40.023795 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f1ef7f16000
+951   15:16:40.024985 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+951   15:16:40.025979 mmap(NULL, 20752, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7f1ef7f10000
+951   15:16:40.026465 close(3)          = 0
+951   15:16:40.027011 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+951   15:16:40.027520 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0"..., 832) = 832
+951   15:16:40.029257 mmap(NULL, 2170256, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7f1ef7c00000
+951   15:16:40.029755 mmap(0x7f1ef7c28000, 1605632, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x28000) = 0x7f1ef7c28000
+951   15:16:40.030261 mmap(0x7f1ef7db0000, 323584, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1b0000) = 0x7f1ef7db0000
+951   15:16:40.030733 mmap(0x7f1ef7dff000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1fe000) = 0x7f1ef7dff000
+951   15:16:40.031242 mmap(0x7f1ef7e05000, 52624, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f1ef7e05000
+951   15:16:40.031750 close(3)          = 0
+951   15:16:40.032246 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f1ef7f0d000
+951   15:16:40.036663 munmap(0x7f1ef7f10000, 20752) = 0
+951   15:16:40.037201 openat(AT_FDCWD, "/dev/shm/bc_game", O_RDWR|O_NOFOLLOW|O_CLOEXEC) = 3
+951   15:16:40.037637 mmap(NULL, 84464, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0x7f1ef7ef8000
+951   15:16:40.038183 close(3)          = 0
+951   15:16:40.041032 write(1, "\320\222\320\260\321\210\320\265 \320\270\320\274\321\217: ", 17) = 17
+951   15:16:40.041575 read(0, "bob\n", 1024) = 4
+951   15:16:43.199893 write(1, "\320\232\320\276\320\274\320\260\320\275\320\264\321\213:\n  /list         "..., 62) = 62
+951   15:16:43.200514 write(1, "  /create <\320\270\320\274\321\217> <N>     - \321\201\320"..., 178) = 178
+951   15:16:43.201139 write(1, "  /quit                 - \320\262\321\213\321\205"..., 83) = 83
+951   15:16:43.201782 write(1, "> ", 2) = 2
+951   15:16:43.202359 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:43.303698 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:16:43.305622 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:43.306236 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:43.407374 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:43.508890 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:43.610420 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:43.712039 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:43.813225 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:16:43.815080 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:43.815670 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:43.916708 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:44.017823 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:16:44.019372 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:44.019957 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:44.121142 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:44.222194 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:44.323397 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:44.424691 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:44.526129 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:16:44.528708 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:44.529287 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:44.630545 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:44.731704 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:44.832783 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:44.933769 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:45.034776 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:45.135750 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:45.236792 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:16:45.239015 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:45.239651 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:45.340628 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:45.441632 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:45.542806 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:45.643854 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:45.745158 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:45.846589 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:45.947725 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:46.049499 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:46.150617 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:46.251504 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:46.352389 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:46.453517 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:46.554437 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:46.655592 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:46.756872 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:46.857963 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:46.959218 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:47.060353 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:47.161394 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:47.262503 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:47.363701 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:47.464824 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:47.565755 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:16:47.567436 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:47.568189 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:47.669356 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:47.770420 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:16:47.771533 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:47.772111 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:47.873319 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:47.974874 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:16:47.975752 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:47.976508 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:48.077537 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:48.178779 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:48.279878 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:48.381017 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:48.482177 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:48.583135 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:48.684207 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:48.785399 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:16:48.787162 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:48.787831 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:48.889164 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:48.990548 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:49.091717 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:49.192816 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:49.294003 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:49.395082 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:49.496233 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:49.597245 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:49.698486 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:49.799536 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:49.900711 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:50.001809 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:50.103028 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:50.204192 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:50.305524 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:50.406829 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:50.508094 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:50.609371 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:50.710622 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:50.811844 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:50.913354 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:51.014428 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:51.115774 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:51.217061 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:51.318453 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:16:51.321699 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:51.322479 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:51.423908 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:51.524897 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:51.625951 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:51.727206 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:51.828147 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:51.929144 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:52.030294 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:52.131415 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:16:52.132122 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:52.132841 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:52.234017 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:16:52.236121 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:52.236871 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:52.337879 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:52.439186 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:16:52.440731 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:52.441340 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:52.542481 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:16:52.543205 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:52.543821 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:52.645201 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:52.746236 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:52.847329 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:52.948484 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:53.049664 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:53.150716 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:53.251825 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:53.353109 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:53.454295 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:53.555555 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:53.656569 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:53.757621 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:53.858505 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:53.959458 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:54.060979 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:54.162125 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:16:54.162701 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:54.163317 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:54.264713 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:16:54.265525 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:54.266319 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:54.367712 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:16:54.368662 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:54.369271 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:54.470219 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:54.571143 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:54.672292 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:54.773470 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:54.874685 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:54.975728 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:55.077015 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:55.178331 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:55.279760 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:55.381489 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:55.483132 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:55.584569 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:55.686052 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:55.787116 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:55.888247 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:55.989309 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:56.090313 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:56.191610 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:56.292883 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:56.394066 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:56.495207 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:56.596487 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:56.697654 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:56.798512 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:56.899439 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:57.000469 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:57.101855 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:16:57.103927 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:57.105003 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:57.205967 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:57.307151 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:57.409190 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:57.510929 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:57.612461 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:57.713757 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:16:57.714397 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:57.715020 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:57.815977 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:57.917043 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:58.018076 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:58.119315 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:58.220497 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:58.321818 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:16:58.323824 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:58.324445 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:58.425438 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:16:58.427195 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:58.427785 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:58.528995 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:58.630097 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:58.731172 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:58.832549 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:58.933810 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:59.035219 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:59.136433 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:59.237514 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:59.339124 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:59.440494 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:59.542039 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:59.643354 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:59.744953 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:16:59.747016 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:59.747704 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:59.848913 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:16:59.850733 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:59.851338 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:16:59.952396 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:16:59.954344 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:16:59.955052 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:00.056193 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:00.056762 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:00.057394 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:00.158520 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:00.160446 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:00.161047 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:00.262211 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:00.363423 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:00.464791 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:00.566050 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:00.667266 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:00.768337 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:00.869479 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:00.970652 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:01.072092 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:01.073800 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:01.074482 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:01.175907 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:01.277694 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:01.280357 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:01.281057 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:01.382288 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:01.483504 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:01.485216 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:01.486005 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:01.587497 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:01.688956 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:01.690854 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:01.691593 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:01.792796 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:01.793517 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:01.794201 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:01.895226 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:01.895951 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:01.896738 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:01.998048 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:02.099442 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:02.200830 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:02.302519 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:02.404368 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:02.506235 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:02.607669 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:02.709129 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:02.810375 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:02.911334 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:03.012323 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:03.113336 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:03.214208 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:03.315709 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:03.417145 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:03.518317 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:03.619211 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:03.720021 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:03.820824 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:03.921927 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:03.922584 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:03.923248 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:04.024326 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:04.026262 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:04.026762 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:04.128018 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:04.229320 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:04.330680 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:04.331594 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:04.332297 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:04.433607 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:04.436108 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:04.436940 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:04.538488 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:04.639639 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:04.741008 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:04.842097 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:04.943336 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:04.944056 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:04.944782 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:05.045964 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:05.147130 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:05.248160 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:05.349609 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:05.450624 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:05.452299 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:05.452916 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:05.554119 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:05.554799 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:05.555554 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:05.656532 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:05.757728 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:05.858735 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:05.960210 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:06.061442 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:06.162662 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:06.263818 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:06.365225 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:06.466599 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:06.567698 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:06.668793 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:06.769795 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:06.871150 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:06.871922 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:06.872817 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:06.974063 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:06.974659 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:06.975227 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:07.076210 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:07.076834 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:07.077537 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:07.178467 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:07.279456 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:07.380458 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:07.381140 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:07.381729 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:07.483000 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:07.584458 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:07.586301 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:07.587087 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:07.688334 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:07.789659 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:07.791690 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:07.792333 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:07.893822 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:07.995548 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:08.097329 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:08.099866 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:08.100459 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:08.201704 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:08.202649 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:08.203396 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:08.304942 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:08.406143 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:08.408298 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:08.409035 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:08.510177 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:08.611351 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:08.712554 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:08.813692 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:08.815204 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:08.815725 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:08.916998 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:09.018074 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:09.019485 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:09.020047 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:09.121274 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:09.222464 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:09.323439 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:09.424817 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:09.526380 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:09.627697 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:09.729093 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:09.830152 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:09.931276 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:10.032807 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:10.134252 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:10.235864 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:10.337155 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:10.438191 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:10.438755 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:10.439306 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:10.540203 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:10.541755 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:10.542223 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:10.643326 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:10.645128 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:10.645878 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:10.746884 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:10.848165 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:10.850396 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:10.850972 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:10.952327 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:10.953244 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:10.953987 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:11.055441 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:11.157012 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:11.159526 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:11.160216 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:11.261448 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:11.362673 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:11.364443 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:11.365169 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:11.466227 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:11.567622 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:11.669118 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:11.770490 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:11.871516 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:11.972545 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:12.073638 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:12.174733 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:12.275896 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:12.377016 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:12.478042 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:12.579245 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:12.680429 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:12.781613 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:12.882678 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:12.884666 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:12.885212 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:12.986522 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:13.087719 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:13.188732 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:13.290141 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:13.391532 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:13.492664 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:13.593902 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:13.695219 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:13.796422 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:13.897605 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:13.999090 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:14.100545 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:14.102628 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:14.103305 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:14.204377 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:14.305328 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:14.406341 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:14.507476 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:14.509082 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:14.509673 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:14.610620 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:14.711678 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:14.812959 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:14.813821 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:14.814530 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:14.915573 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:15.017154 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:15.019469 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:15.020285 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:15.121918 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:15.223523 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:15.224234 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:15.225206 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:15.326536 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:15.327348 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:15.328074 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:15.429391 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:15.530876 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:15.632104 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:15.733223 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:15.834184 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:15.935164 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:16.036103 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:16.137195 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:16.238210 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:16.339098 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:16.440147 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:16.541298 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:16.642521 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:16.743716 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:16.845173 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:16.946413 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:17.047451 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:17.148821 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:17.249953 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:17.251749 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:17.252328 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:17.353234 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:17.454280 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:17.555214 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:17.657024 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:17.758527 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:17.859605 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:17.961202 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:18.062371 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:18.163666 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:18.264824 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:18.365749 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:18.466682 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:18.567461 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:18.668805 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:18.770051 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:18.772124 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:18.772907 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:18.874028 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:18.875240 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:18.875887 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:18.977218 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:19.078530 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:19.179563 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:19.280711 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:19.381949 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:19.483377 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:19.485324 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:19.485947 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:19.587372 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:19.590088 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:19.590802 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:19.691890 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:19.693929 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:19.694710 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:19.796069 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:19.897660 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:19.999102 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:20.100279 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:20.201855 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:20.303188 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:20.404248 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:20.505299 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:20.606637 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:20.708094 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:20.809569 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:20.910853 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:21.011954 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:21.113033 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:21.114308 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:21.115008 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:21.216314 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:21.219198 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:21.219879 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:21.321151 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:21.422464 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:21.524027 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:21.526195 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:21.526990 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:21.628276 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:21.729471 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:21.830473 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:21.931388 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:22.032337 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:22.133451 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:22.234548 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:22.335667 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:22.436940 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:22.538440 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:22.639779 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:22.741037 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:22.842264 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:22.943643 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:23.045078 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:23.146332 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:23.247471 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:23.348492 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:23.449502 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:23.550646 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:23.651821 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:23.753327 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:23.854561 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:23.955766 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:24.056910 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:24.158042 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:24.259139 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:24.360161 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:24.461066 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:24.562079 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:24.663090 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:24.764094 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:24.865229 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:24.966363 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:25.067736 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:25.169244 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:25.270265 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:25.371614 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:25.372287 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:25.372997 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:25.474152 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:25.575317 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:25.676514 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:25.777552 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:25.878739 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:25.979922 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:25.982006 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:25.982591 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:26.083536 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:26.184693 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:26.285641 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:26.386744 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:26.487648 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:26.588513 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:26.689511 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:26.790572 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:26.891587 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:26.992532 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:27.093676 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:27.095828 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:27.096410 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:27.197454 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:27.298397 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:27.399433 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:27.401238 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:27.401903 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:27.502883 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:27.603985 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:27.705349 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:27.807056 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:27.810228 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:27.810934 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:27.912067 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:28.013368 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:28.014238 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:28.015005 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:28.116151 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:28.217503 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:28.219126 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:28.219839 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:28.320699 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:28.322491 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:28.322986 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:28.423879 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:28.425129 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:28.425609 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:28.526620 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:28.627573 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:28.728561 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:28.829543 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:28.830152 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:28.830760 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:28.931815 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:29.033058 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:29.134071 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:29.235335 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:29.336962 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:29.438278 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:29.539354 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:29.640540 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:29.741729 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:29.842776 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:29.943846 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:30.044975 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:30.046410 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:30.047167 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:30.148537 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:30.249416 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:30.350489 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:30.451392 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:30.453001 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:30.453385 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:30.554094 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:30.655017 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:30.755909 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:30.856965 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:30.957895 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:31.058909 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:31.159931 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:31.260934 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:31.361956 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:31.462749 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:31.563663 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:31.664404 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:31.664952 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:31.665599 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:31.766330 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:31.867716 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:31.968520 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:32.069850 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:32.171075 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:32.272746 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:32.374073 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:32.475217 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:32.576772 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:32.677728 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:32.778758 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:32.880061 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:32.981196 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:33.082387 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:33.183309 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:33.284212 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:33.385173 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:33.486090 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:33.587222 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:33.588912 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:33.589535 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:33.690483 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:33.692051 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:33.692726 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:33.793751 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:33.894865 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:33.996012 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:34.097297 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:34.198376 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:34.299597 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:34.400788 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:34.501895 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:34.602956 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:34.703788 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:34.804621 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:34.905602 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:35.006355 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:35.107310 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:35.208237 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:35.309117 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:35.410189 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:35.511173 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:35.612041 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:35.712916 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:35.714699 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:35.715252 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:35.816424 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:35.917308 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:36.018370 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:36.119450 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:36.221098 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:36.322776 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:36.423956 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:36.525554 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:36.626900 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:36.728036 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:36.829152 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:36.930151 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:37.031455 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:37.132768 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:37.233775 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:37.234314 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:37.234841 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:37.336157 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:37.337625 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:37.338388 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:37.439517 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:37.441074 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:37.441715 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:37.542754 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:37.643793 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:37.744958 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:37.846025 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:37.947191 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:38.048238 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:38.149360 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:38.250531 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:38.351999 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:38.453631 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:38.554877 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:38.656319 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:38.757715 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:38.858943 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:38.960123 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:39.061483 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:39.162633 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:39.263554 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:39.364759 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:39.465881 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:39.567195 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:39.668711 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:39.769586 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:39.870863 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:39.972135 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:40.073229 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:40.174317 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:40.175740 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:40.176339 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:40.277186 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:40.278112 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:40.278605 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:40.379474 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:40.381176 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:40.381768 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:40.483276 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:40.485051 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:40.485861 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:40.587131 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:40.588043 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:40.588758 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:40.689844 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:40.791440 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:40.893023 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:40.994341 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:41.095714 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:41.197153 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:41.298015 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:41.398982 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:41.499947 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:41.601117 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:41.702342 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:41.803362 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:41.904640 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:42.005712 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:42.107164 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:42.208367 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:42.309853 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:42.411341 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:42.513052 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:42.613920 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:42.714752 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:42.815531 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:42.916299 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:43.017531 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:43.018298 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:43.019017 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:43.120132 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:43.221470 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:43.322576 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:43.423834 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:43.525291 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:43.526799 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:43.527556 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:43.628744 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:43.730050 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:43.731731 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:43.732428 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:43.833432 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:43.934534 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:44.035821 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:44.137208 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:44.238448 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:44.339347 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:44.440456 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:44.441924 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:44.442624 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:44.543871 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:44.645106 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:44.647357 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:44.648055 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:44.749259 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:44.749927 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:44.750617 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:44.852112 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:44.953279 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:45.054282 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:45.155235 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:45.256961 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:45.357895 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:45.458837 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:45.459320 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:45.459801 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:45.560893 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:45.661853 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:45.762873 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:45.863728 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:45.965067 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:46.066173 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:46.167237 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:46.268181 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:46.369233 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:46.470342 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:46.571356 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:46.573853 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:46.574473 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:46.675716 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:46.777055 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:46.878352 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:46.979735 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:47.081004 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:47.182385 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:47.283456 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:47.384981 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:47.486240 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:47.587303 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:47.688347 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:47.789775 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:47.891174 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:47.992453 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:48.093871 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:48.195891 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:48.297590 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:48.398815 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:48.499850 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:48.600952 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:48.702017 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:48.803188 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:48.904114 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:49.005253 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:49.106631 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:49.207546 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:49.208079 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:49.208763 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:49.309918 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:49.411321 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:49.412051 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:49.412772 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:49.514101 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:49.615899 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:49.618255 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:49.618960 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:49.720059 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:49.821334 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:49.923060 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:50.024418 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:50.026846 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:50.027692 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:50.129067 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:50.230515 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:50.231385 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:50.232214 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:50.333153 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:50.334732 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:50.335454 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:50.436604 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:50.537990 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:50.639288 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:50.740728 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:50.842552 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:50.944079 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:51.045167 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:51.146447 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:51.248140 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:51.349861 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:51.450998 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:51.552735 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:51.654012 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:51.755209 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:51.856503 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:51.957693 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:52.058954 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:52.160032 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:52.261217 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:52.362226 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:52.463412 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:52.564317 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:52.665343 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:52.766552 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:52.867637 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:52.968763 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:52.970557 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:52.971167 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:53.072347 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:53.173598 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:53.274664 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:53.376192 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:53.477853 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:53.579033 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:53.680341 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:53.782033 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:53.884010 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:53.985715 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:54.087729 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:54.188944 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:54.190199 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:54.190810 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:54.291983 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:54.393294 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:54.394022 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:54.394689 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:54.495615 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:54.496700 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:54.497136 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:54.598197 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:54.699115 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:54.800178 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:54.901211 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:55.002207 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:55.103149 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:55.204393 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:55.305872 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:55.407200 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:55.508317 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:55.609332 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:55.710294 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:55.811386 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:55.912398 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:56.013333 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:56.114369 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:56.215753 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:56.316911 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:56.418076 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:56.419344 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 1
+951   15:17:56.420127 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:56.521242 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:56.622215 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:56.723284 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:56.824273 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:56.925357 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:57.026821 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:57.128202 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:57.229425 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:57.330582 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:57.331218 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:57.432190 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:57.434132 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:57.434739 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:57.535919 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:57.536797 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:57.537475 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:57.638513 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:57.739841 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:57.841211 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:17:57.843297 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:57.844252 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:57.945307 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:17:57.945852 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:17:57.946407 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:58.047550 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:58.148761 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:58.250083 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:58.351108 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:58.452096 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:58.552972 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:58.653999 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:58.754952 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:58.856071 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:58.957138 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:59.057950 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:59.158999 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:59.259748 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:59.360679 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:59.461375 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:59.562112 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:59.663271 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:59.764310 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:59.865279 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:17:59.966216 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:00.066974 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:00.167829 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:00.268755 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:00.370005 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:00.470977 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:00.571981 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:00.673048 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:00.774343 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:00.875500 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:00.976460 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:01.078084 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:01.179260 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:01.180909 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 1
+951   15:18:01.181570 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:01.282692 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:01.383738 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:01.484829 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:01.585798 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:01.686673 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:01.787625 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:01.888633 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:01.989587 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:02.090437 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:02.191757 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:02.293020 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:02.394354 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:02.495355 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:02.596540 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:02.697674 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:02.798662 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:02.899722 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:03.000749 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:03.101731 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:03.202941 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:03.304332 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:03.405947 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:03.406751 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:03.507795 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:03.609022 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:03.610520 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:03.611331 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:03.712554 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:03.714659 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 1
+951   15:18:03.715482 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:03.816993 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:03.918127 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:04.019191 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:04.120522 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:04.221504 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:04.322737 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:04.424094 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:04.525341 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 1 (in [0], left {tv_sec=0, tv_nsec=31600789})
+951   15:18:04.594454 read(0, "/list\n", 1024) = 6
+951   15:18:04.595035 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=5000000}, NULL) = 0
+951   15:18:04.600936 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=5000000}, NULL) = 0
+951   15:18:04.606854 write(1, "\320\230\320\263\321\200\321\213:\n", 10) = 10
+951   15:18:04.607499 write(1, "  room1 (1/2)\n", 14) = 14
+951   15:18:04.608226 write(1, "> ", 2) = 2
+951   15:18:04.609134 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:04.710456 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:04.812027 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:04.913281 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:05.014453 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:05.115496 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:05.216480 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:05.317432 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:05.418518 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:05.519444 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:05.620533 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:05.721606 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:05.822924 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:05.924183 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:06.025267 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:06.126349 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:06.227656 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:06.328875 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:06.329526 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:06.330128 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:06.431261 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:06.532406 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:06.633649 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:06.735414 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:06.837014 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:06.938389 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:07.039655 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:07.140733 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:07.141418 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:07.142059 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:07.242963 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:07.343880 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:07.344929 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:07.345490 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:07.446540 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:07.547526 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:07.648830 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:07.750136 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:07.851103 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:07.952170 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:08.053144 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:08.154089 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:08.255332 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:08.356364 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:08.457419 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:08.558854 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:08.659835 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:08.760837 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:08.862033 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:08.963279 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:09.064473 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:09.165529 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:09.266664 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:09.368026 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:09.469505 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:09.570406 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:09.671144 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:09.771958 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:09.772579 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:09.773197 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:09.874156 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:09.975542 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:10.076768 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:10.077487 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:10.078083 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:10.179100 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:10.279853 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:10.380884 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:10.481712 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:10.582744 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:10.683799 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:10.784929 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:10.886338 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:10.987686 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:11.088985 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:11.190213 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:11.291786 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:11.393103 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:11.494172 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:11.595391 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:11.696780 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 1 (in [0], left {tv_sec=0, tv_nsec=61577500})
+951   15:18:11.735938 read(0, "/join room1\n", 1024) = 12
+951   15:18:11.736483 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:11.736992 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:11.737484 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=5000000}, NULL) = 0
+951   15:18:11.743233 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=5000000}, NULL) = 0
+951   15:18:11.748951 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:11.750366 write(1, "\320\222\321\213 \320\262 \320\270\320\263\321\200\320\265 'room1' (2/2)\n", 31) = 31
+951   15:18:11.750942 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:11.751485 write(1, "> ", 2) = 2
+951   15:18:11.752125 write(1, "\r[*] \320\230\320\263\321\200\320\260 \320\275\320\260\321\207\320\260\320\273\320\260\321\201\321\214! "..., 76) = 76
+951   15:18:11.752853 write(1, "> ", 2) = 2
+951   15:18:11.753507 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:11.854505 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:11.955700 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:12.057165 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:12.158320 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:12.259307 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:12.360530 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:12.461552 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:12.562814 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:12.664029 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:12.765584 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:12.768730 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:12.769556 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:12.870549 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:12.971362 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:13.072543 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:13.173828 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:13.274761 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:13.375801 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:13.477114 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:13.578299 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:13.679467 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:13.780765 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:13.882067 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:13.983177 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:14.084729 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:14.186467 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:14.189026 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:14.189860 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:14.291206 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:14.392711 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:14.393504 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:14.394175 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:14.495999 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:14.597860 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:14.699019 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:14.800028 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:14.901213 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:15.002865 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:15.104132 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:15.205157 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:15.306043 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:15.306632 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:15.307239 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:15.408258 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:15.509227 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:15.510432 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:15.511005 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:15.612117 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:15.713217 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:15.814212 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:15.816391 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:15.817246 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:15.918555 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:16.019510 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:16.120916 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:16.123005 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:16.123723 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:16.225212 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:16.326398 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:16.427310 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:16.528367 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:16.629546 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:16.730965 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:16.831787 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:16.932949 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:17.033646 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:17.134313 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:17.234923 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:17.335648 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:17.436414 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:17.537235 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:17.638294 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:17.739219 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:17.740270 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:17.740984 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:17.841837 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:17.942698 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:18.043977 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:18.044471 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:18.044992 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:18.146436 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:18.247382 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:18.348494 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:18.449608 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:18.450970 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:18.451422 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:18.552765 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:18.654047 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:18.755465 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:18.757030 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:18.757781 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:18.858969 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:18.859799 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:18.860524 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:18.961724 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:19.063011 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:19.164130 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:19.265295 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:19.366416 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:19.368226 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:19.369020 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:19.470103 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:19.570913 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:19.671788 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:19.772805 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:19.874195 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:19.975595 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:20.076900 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:20.177891 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:20.279082 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:20.380259 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:20.481524 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:20.583331 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:20.684978 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:20.786097 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:20.887545 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:20.988713 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:21.090024 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:21.191156 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:21.292248 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:21.393325 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:21.494583 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:21.595538 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:21.696710 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:21.797737 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:21.898820 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:21.999838 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:22.100886 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:22.102639 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:22.103162 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:22.204137 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:22.304989 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:22.405862 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:22.506598 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:22.607445 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:22.608286 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:22.608939 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:22.709844 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:22.810808 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:22.911539 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:23.012689 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:23.113497 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:23.115648 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:23.116221 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:23.217362 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:23.318265 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:23.419295 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:23.520232 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:23.621381 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:23.722310 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:23.823292 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:23.924220 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:24.025249 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:24.126268 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:24.227771 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:24.328998 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:24.430063 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:24.531080 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:24.632083 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:24.733101 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:24.833885 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:24.934785 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:25.035879 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:25.036960 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:25.037548 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:25.138590 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:25.240238 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:25.342140 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:25.443563 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:25.545034 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:25.646718 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:25.748264 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:25.849872 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:25.950931 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:26.052142 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:26.153803 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:26.255696 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:26.258569 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:26.259161 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:26.360256 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:26.461257 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:26.562106 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:26.563668 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:26.564226 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:26.665190 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:26.766152 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:26.867227 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:26.869103 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:26.869744 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:26.970975 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:26.973084 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:26.973770 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:27.074843 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:27.175913 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:27.276986 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:27.378110 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:27.479720 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:27.581131 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:27.682690 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:27.783678 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:27.884896 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:27.986311 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:28.087820 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:28.189452 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:28.290857 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:28.391909 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:28.492755 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:28.593804 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:28.695158 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:28.796361 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:28.897444 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:28.998662 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:29.099813 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:29.200889 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:29.301973 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:29.403849 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:29.505418 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:29.606660 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:29.707833 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:29.809192 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:29.910483 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:30.011618 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:30.112905 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:30.213998 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:30.315350 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:30.416994 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 1 (in [0], left {tv_sec=0, tv_nsec=70784162})
+951   15:18:30.447065 read(0, "table\n", 1024) = 6
+951   15:18:30.447659 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=5000000}, NULL) = 0
+951   15:18:30.453482 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=5000000}, NULL) = 0
+951   15:18:30.459285 write(1, "table: \320\261\321\213\320\272\320\276\320\262 1, \320\272\320\276\321\200\320\276\320\262 "..., 34) = 34
+951   15:18:30.459862 write(1, "> ", 2) = 2
+951   15:18:30.460409 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:30.561479 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:30.663037 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:30.764896 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:30.866362 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:30.967592 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:31.068891 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:31.170035 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:31.271160 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:31.372727 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:31.474494 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:31.575901 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:31.676845 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:31.778012 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:31.879369 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:31.980828 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:32.082056 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:32.183536 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:32.185716 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:32.186548 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:32.287993 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:32.290141 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:32.290842 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:32.391942 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:32.393202 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:32.393742 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:32.494627 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:32.596044 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:32.697202 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:32.798457 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:32.899491 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:33.000522 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:33.101688 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:33.202800 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:33.304007 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:33.405478 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:33.506646 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:33.607526 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:33.708509 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:33.809621 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:33.910622 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:34.012018 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:34.113371 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:34.214433 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:34.315822 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:34.417033 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:34.518227 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:34.619409 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:34.720346 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:34.821422 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:34.922462 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:35.023573 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:35.124540 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:35.225619 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:35.326762 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:35.427839 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:35.529332 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:35.630814 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:35.732245 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:35.833502 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:35.934471 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:35.935165 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:35.935859 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:36.036866 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:36.137845 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:36.238919 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:36.340314 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:36.441419 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:36.542552 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:36.643634 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:36.744965 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:36.846058 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:36.946962 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:37.047886 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:37.149113 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:37.250426 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:37.351514 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:37.452454 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:37.454074 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:37.454662 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:37.555848 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:37.657098 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:37.758214 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:37.859229 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:37.960355 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:38.061383 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:38.162972 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:38.264179 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:38.365500 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:38.466937 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:38.568233 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:38.669722 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:38.671383 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:38.672139 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:38.773738 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:38.875387 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:38.976718 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:39.078178 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:39.079046 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:39.079809 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:39.180893 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:39.281951 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:39.282609 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:39.283332 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:39.384421 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:39.385921 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:39.386798 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:39.487967 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:39.589008 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:39.690566 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:39.792132 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:39.893410 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:39.894917 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:39.895610 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:39.997078 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:40.098189 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:40.199289 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:40.300476 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:40.302185 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:40.302871 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:40.404167 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:40.404949 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:40.405644 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:40.507059 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:40.608158 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:40.608954 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:40.609331 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:40.710052 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:40.811064 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:40.912345 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:41.013523 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:41.114464 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:41.215508 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:41.316539 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:41.417555 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:41.518748 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:41.619817 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:41.721079 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:41.822655 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:41.923848 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:42.025244 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:42.126480 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:42.128215 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:42.129004 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:42.230113 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:42.331256 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:42.432534 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:42.533481 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:42.634889 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:42.736456 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:42.837708 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:42.839220 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:42.839944 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:42.941219 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:43.042489 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:43.043398 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:43.044106 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:43.145287 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:43.246119 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:43.347032 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:43.447975 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:43.549383 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:43.650519 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:43.751880 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:43.752712 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:43.753112 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:43.854154 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:43.955094 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:44.056188 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:44.157308 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:44.258303 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:44.359444 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:44.460966 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:44.562003 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:44.563804 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:44.564476 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:44.665834 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:44.667317 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:44.668125 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:44.769311 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:44.870460 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:44.971545 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:45.072853 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:45.173922 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:45.274941 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:45.375977 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:45.476878 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:45.577934 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:45.579767 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:45.580423 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:45.681453 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:45.782662 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:45.883799 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:45.985030 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 1 (in [0], left {tv_sec=0, tv_nsec=84641732})
+951   15:18:46.001083 read(0, "tiger\n", 1024) = 6
+951   15:18:46.001620 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=5000000}, NULL) = 0
+951   15:18:46.007416 clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=5000000}, NULL) = 0
+951   15:18:46.013199 write(1, "\320\237\320\236\320\221\320\225\320\224\320\220! \320\241\320\273\320\276\320\262\320\276: tiger\n", 32) = 32
+951   15:18:46.013846 write(1, "> ", 2) = 2
+951   15:18:46.014494 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:46.115537 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:46.216800 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:46.317894 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:46.418905 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:46.419486 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:46.420111 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:46.521214 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:46.622199 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:46.723158 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:46.724474 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:46.725014 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:46.825986 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:46.826569 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:46.827121 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:46.928055 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:46.928870 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:46.929542 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:47.030932 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:47.132174 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:47.233876 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:47.335452 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:47.437417 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:47.538654 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:47.639682 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:47.740516 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:47.841303 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:47.843499 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:47.844172 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:47.945188 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:48.045954 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:48.146382 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:48.247359 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:48.348513 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:48.449311 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:48.550219 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:48.651198 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:48.752185 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:48.852960 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:48.953839 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:49.055051 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:49.155956 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:49.256895 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:49.258703 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:49.259199 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:49.360185 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:49.461391 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:49.562474 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:49.563104 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:49.563648 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:49.664483 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:49.765513 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:49.866581 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:49.967682 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:50.068949 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:50.170220 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:50.271334 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:50.372382 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:50.473393 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:50.574603 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:50.675637 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:50.776757 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:50.877858 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:50.979243 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:50.981160 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:50.981812 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:51.083058 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:51.084889 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:51.085509 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:51.186707 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:51.287805 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:51.389000 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:51.490081 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:51.591194 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:51.692085 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:51.793193 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:51.894321 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:51.995635 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:52.097113 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:52.198234 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:52.299656 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:52.400871 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:52.501917 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:52.602895 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:52.703909 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:52.804851 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:52.905791 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:53.006916 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:53.107715 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:53.208862 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:53.309948 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:53.410683 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:53.511555 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:53.612469 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:53.713417 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:53.814401 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:53.915338 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:54.016602 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:54.117656 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:54.218880 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:54.320463 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:54.422034 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:54.523499 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:54.624548 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:54.725747 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:54.826734 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:54.927618 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:55.028778 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:55.129967 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:55.230959 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:55.331925 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:55.432953 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:55.533976 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:55.634931 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:55.736001 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:55.837085 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:55.938052 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:56.039237 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:56.140367 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:56.241581 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:56.342882 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:56.444290 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:56.545448 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:56.646636 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:56.747481 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:56.748002 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:56.748704 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:56.849972 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:56.951137 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:57.052461 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:57.054251 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:57.055171 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:57.155900 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:57.256551 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:57.357077 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:57.458387 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:57.559692 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:57.660807 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:57.761901 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:57.862892 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+951   15:18:57.863538 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:57.864162 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:57.965040 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:57.966860 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:57.967391 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:58.068311 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:58.169165 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:58.269921 futex(0x7f1ef7ef8000, FUTEX_WAIT, 2, NULL) = 0
+951   15:18:58.271246 futex(0x7f1ef7ef8000, FUTEX_WAKE, 1) = 0
+951   15:18:58.271670 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:58.372727 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:58.473874 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:58.574946 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:58.676105 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:58.777501 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:58.878846 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = 0 (Timeout)
+951   15:18:58.979930 pselect6(1, [0], NULL, NULL, {tv_sec=0, tv_nsec=100000000}, NULL) = ? ERESTARTNOHAND (To be restarted if no handler)
+951   15:18:59.038719 --- SIGINT {si_signo=SIGINT, si_code=SI_KERNEL} ---
+951   15:18:59.039468 munmap(0x7f1ef7ef8000, 84464) = 0
+951   15:18:59.040881 +++ exited with 0 +++
